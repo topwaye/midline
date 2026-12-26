@@ -1,7 +1,7 @@
 # ENGLISH DOES A MIDLINE
 Copyright (C) 1976.12.27 TOP WAYE topwaye@hotmail.com
 
-Basic human brain language logic shown by a recursive algorithm running on a basic CPU architecture
+Basic human brain language logic shown by a recursive algorithm running on a basic CPU architecture.
 
 **Give some words to Midline:**
 
@@ -43,12 +43,12 @@ aren't you as tall as him
 aren't you as tall as he is (tall)  
 don't you work as hard as you can (work) (hard)  
 
-Midline shows how our brains actually think to form sentences
+Midline shows how our brains actually think to form sentences.
 
-All the thinking in our brains is just mathematical permutations and combinations
+All the thinking in our brains is just mathematical permutations and combinations.
 
 ## GUI
 
-Launch `midline.exe` without arguments to open the sentence-structure explorer. Select a group and sentence to see its generated text and a custom-drawn graph of the linked words and sentence containers. Blue lines show next/previous word links, orange lines show segment/down links (word down-links are laid out horizontally), green lines show nested-sentence links, and purple lines show sentence-start links. Scroll over the sentence list or graph to navigate; the sentence list's vertical scrollbar can also be dragged or clicked. Hold Shift while scrolling over the graph to move horizontally. Custom-styled horizontal and vertical scrollbars appear when the graph exceeds its viewport; drag a scrollbar thumb or click its track to navigate. Left/right arrow keys switch groups, up/down arrows select sentences, Page Up/Page Down move by ten sentences, and Home/End select the first/last sentence. Shift+left/right scrolls the graph horizontally. The interface draws its own sentence list, graph, and scrollbars rather than using Windows list or tree controls. As a result, these controls do not currently expose native list/tree semantics to screen readers or support Tab-based control navigation. The viewer also has fixed display limits (96 sentences per group, 128 graph nodes, 256 graph links, and 512 bytes of sentence text); omitted or truncated content is indicated in the UI.
+Launch `midline.exe` without arguments to open the sentence-structure explorer. Select a group and sentence to see its generated text and a custom-drawn graph of the linked words and sentence containers. Blue lines show next/previous word links, orange lines show segment/down links (word down-links are laid out horizontally), green lines show nested-sentence links, and purple lines show sentence-start links. Nodes are kept separate, and each nested-sentence depth is placed in its own vertical band with a clear gap from the main clause. Scroll over the sentence list or graph to navigate; the sentence list's vertical scrollbar can also be dragged or clicked. Hold Shift while scrolling over the graph to move horizontally. Custom-styled horizontal and vertical scrollbars appear when the graph exceeds its viewport; drag a scrollbar thumb or click its track to navigate. Left/right arrow keys switch groups, up/down arrows select sentences, Page Up/Page Down move by ten sentences, and Home/End select the first/last sentence. Shift+left/right scrolls the graph horizontally. The interface draws its own sentence list, graph, and scrollbars rather than using Windows list or tree controls. As a result, these controls do not currently expose native list/tree semantics to screen readers or support Tab-based control navigation. The viewer also has fixed display limits (96 sentences per group, 128 graph nodes, 256 graph links, and 512 bytes of sentence text); omitted or truncated content is indicated in the UI.
 
 Passing a group number (0-4) runs the original console output for that group, for example `midline.exe 0`.

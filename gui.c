@@ -122,6 +122,7 @@
 #define NODE_HEIGHT            44
 #define NODE_COLUMN_STEP       184
 #define NODE_ROW_STEP          70
+#define NESTED_ROW_GAP         1
 #define CARD_STRIDE            64
 
 enum edge_kind
@@ -166,7 +167,6 @@ struct sentence_item
     struct graph_edge edges [ MAX_GRAPH_EDGES ];
     int node_count;
     int edge_count;
-    int rows [ MAX_GRAPH_NODES ];
     int max_depth;
     int overflow;
 };
@@ -611,18 +611,33 @@ static int group_count ( void )
     return count < MAX_GROUPS ? count : MAX_GROUPS;
 }
 
-static int allocate_node_row ( struct sentence_item * item, int column, int preferred_row )
+static int allocate_node_row ( struct sentence_item * item, int depth, int column, int preferred_row )
 {
-    int row = preferred_row >= 0 ? preferred_row : item -> rows [ column ];
+    int row = preferred_row >= 0 ? preferred_row : 0;
     int i;
     int occupied;
+    int next_row = 0;
+
+    for ( i = 0; i < item -> node_count - 1; i ++ )
+    {
+        const struct graph_node * node = & item -> nodes [ i ];
+        if ( node -> depth == depth && node -> column == column )
+        {
+            if ( next_row <= node -> row )
+                next_row = node -> row + 1;
+        }
+    }
+
+    if ( preferred_row < 0 )
+        return next_row;
 
     do
     {
         occupied = 0;
-        for ( i = 0; i < item -> node_count; i ++ )
+        for ( i = 0; i < item -> node_count - 1; i ++ )
         {
-            if ( item -> nodes [ i ].column == column && item -> nodes [ i ].row == row )
+            if ( item -> nodes [ i ].depth == depth && item -> nodes [ i ].column == column &&
+                 item -> nodes [ i ].row == row )
             {
                 occupied = 1;
                 row ++;
@@ -631,9 +646,6 @@ static int allocate_node_row ( struct sentence_item * item, int column, int pref
         }
     }
     while ( occupied );
-
-    if ( item -> rows [ column ] <= row )
-        item -> rows [ column ] = row + 1;
 
     return row;
 }
@@ -671,7 +683,7 @@ static int capture_content ( struct sentence_item * item, const struct en_conten
     node -> outer_start = content -> outer_start;
     node -> depth = depth;
     node -> column = column;
-    node -> row = allocate_node_row ( item, column, -1 );
+    node -> row = allocate_node_row ( item, depth, column, -1 );
     if ( depth > item -> max_depth )
         item -> max_depth = depth;
 
@@ -713,7 +725,7 @@ static int capture_word ( struct sentence_item * item, const struct en_word * so
     node -> breakpoint = source -> breakpoint;
     node -> depth = depth;
     node -> column = column;
-    node -> row = allocate_node_row ( item, column, preferred_row );
+    node -> row = allocate_node_row ( item, depth, column, preferred_row );
     if ( depth > item -> max_depth )
         item -> max_depth = depth;
 
@@ -723,6 +735,54 @@ static int capture_word ( struct sentence_item * item, const struct en_word * so
     capture_content ( item, source -> sen_content, depth + 1, column + 1 );
 
     return index;
+}
+
+static void separate_nested_layout ( struct sentence_item * item )
+{
+    int band_heights [ MAX_NESTING ] = { 0 };
+    int band_min_rows [ MAX_NESTING ] = { 0 };
+    int band_found [ MAX_NESTING ] = { 0 };
+    int depth;
+    int i;
+    int row_offset = 0;
+
+    for ( i = 0; i < item -> node_count; i ++ )
+    {
+        const struct graph_node * node = & item -> nodes [ i ];
+        if ( ! band_found [ node -> depth ] )
+        {
+            band_found [ node -> depth ] = 1;
+            band_min_rows [ node -> depth ] = node -> row;
+        }
+        else if ( node -> row < band_min_rows [ node -> depth ] )
+        {
+            band_min_rows [ node -> depth ] = node -> row;
+        }
+    }
+
+    for ( i = 0; i < item -> node_count; i ++ )
+    {
+        struct graph_node * node = & item -> nodes [ i ];
+        if ( band_found [ node -> depth ] )
+            node -> row -= band_min_rows [ node -> depth ];
+    }
+
+    for ( i = 0; i < item -> node_count; i ++ )
+    {
+        const struct graph_node * node = & item -> nodes [ i ];
+        if ( band_heights [ node -> depth ] <= node -> row )
+            band_heights [ node -> depth ] = node -> row + 1;
+    }
+
+    for ( depth = 0; depth <= item -> max_depth; depth ++ )
+    {
+        for ( i = 0; i < item -> node_count; i ++ )
+            if ( item -> nodes [ i ].depth == depth )
+                item -> nodes [ i ].row += row_offset;
+
+        if ( depth < item -> max_depth && band_heights [ depth ] )
+            row_offset += band_heights [ depth ] + NESTED_ROW_GAP;
+    }
 }
 
 static void add_edge ( struct sentence_item * item, int from, int to, enum edge_kind kind, int undirected )
@@ -857,6 +917,7 @@ static void capture_sentence ( struct en_content * content, jump_t renderer )
         item -> text [ -- length ] = '\0';
 
     capture_content ( item, content, 0, 0 );
+    separate_nested_layout ( item );
     capture_edges ( item );
 }
 
