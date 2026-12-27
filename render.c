@@ -19,15 +19,16 @@
  *
  * negation flips a value by marking the value as false with a negation marker to turn the value into its opposite meaning.
  *
- * both 'do' and 'be' mean 'to merge', and their negatives mean 'not to merge'. in language logic, 'to merge' happens automatically,
- * no matter whether 'do' and 'be' are used. 'not to merge' has to be explicitly indicated using the negative forms of 'do' and 'be'.
+ * both 'do' and 'be' mean 'to merge' and act like addition. their negative forms mean 'not to merge' and act like subtraction.
  *
  * note: the negatives of 'do' and 'be' only negate themselves, while 'will', 'have', and 'can' have their own meanings, and their
  *       negative forms only negate themselves as well.
  * note: in English, there are only 2 predicates, 'do' and 'be', which have already degenerated into break syllables, so we no longer
  *       use the predicate concept. instead, we use the complement concept.
- * note: the structure for a negative sentence is 'subject NOT', where 'NOT' is a break syllable version of 'not', that is,
- *       both 'don't' and 'aren't' are equivalent to 'NOT'.
+ * note: the structure for a negative sentence is 'subject NOT', where 'NOT' is a negative break syllable, like 'don't' or 'aren't'.
+ *       a negative sentence works like subtraction, subtracting from the subject, meaning the subject is the minuend! from a math
+ *       perspective, 'not' is a minus sign, while 'NOT' is a subtraction sign.
+ * note: a passive sentence is when the subject's role changes from the doer of an action to the receiver of the action.
  *
  * in ancient times, there were no subjects, only complement-object phrases. in modern times, when constructing a sentence, we need
  * to add a subject to these complement-object phrases.
