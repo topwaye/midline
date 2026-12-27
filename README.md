@@ -43,10 +43,10 @@ aren't you as tall as him
 aren't you as tall as he is (tall)  
 don't you work as hard as you can (work) (hard)  
 
-Midline shows how our brains actually think to form sentences.
+Midline shows how our brains actually think to form sentences:
 <img width="600" height="600" alt="English" src="https://github.com/user-attachments/assets/1c43b388-2490-43dc-a02d-9188fa2e7111" />
 
-All the thinking in our brains is just mathematical permutations and combinations.
+Know that all the thinking in our brains is just mathematical permutations and combinations.
 
 ## GUI
 

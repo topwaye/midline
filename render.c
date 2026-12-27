@@ -91,7 +91,11 @@
  *           -[you] |
  *             +bad |
  *
- * note: all the thinking in our brains is just mathematical permutations and combinations.
+ * as can be seen above, in English logic, there are only 3 elements, SCO, divided by a single midline. when the primary break syllable
+ * 'do' or the secondary break syllable '-ing' is present, the elements are spread on both sides of the midline. when the primary break
+ * syllable 'be' is present, the elements are distributed on just one side.
+ *
+ * know that all the thinking in our brains is just mathematical permutations and combinations.
  *
  * https://github.com/topwaye/midline
  */
