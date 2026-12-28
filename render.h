@@ -23,6 +23,8 @@
  * their negative forms mean 'not to connect', which can be extended to mean 'not to conduct'. in other words, 'do' and 'be' refer to
  * connectivity or conductivity. that is why we say English is a language made of water!
  *
+ * note: even if one puddle of water is not connected to another puddle, they are still related, not unrelated. in other words,
+ *       they are negatively related, which means a puddle can be connected to other puddles, just not to this particular one.
  * note: the negatives of 'do' and 'be' only negate themselves, while 'will', 'have', and 'can' have their own meanings, and their
  *       negative forms only negate themselves as well.
  * note: in English, there are only 2 predicates, 'do' and 'be', which have already degenerated into break syllables, so we no longer
