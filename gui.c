@@ -1404,7 +1404,7 @@ static void draw_interface ( HDC dc, const RECT * client )
     graph_area.bottom = layout.right_panel.bottom;
 
     fill_rect ( dc, & background, RGB ( 15, 23, 42 ) );
-    draw_text ( dc, "MIDLINE", ( RECT ) { scale_ui ( 26 ), scale_ui ( 16 ), scale_ui ( 420 ), scale_ui ( 52 ) },
+    draw_text ( dc, "MIDLINE: ENGLISH IS MADE OF WATER", ( RECT ) { scale_ui ( 26 ), scale_ui ( 16 ), scale_ui ( 420 ), scale_ui ( 52 ) },
                 RGB ( 248, 250, 252 ), title_font, DT_LEFT | DT_VCENTER | DT_SINGLELINE );
     draw_text ( dc, "Explore generated sentences and their linked data structures",
                 ( RECT ) { scale_ui ( 28 ), scale_ui ( 52 ), width - scale_ui ( 24 ), scale_ui ( 76 ) },
