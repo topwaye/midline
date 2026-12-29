@@ -23,7 +23,7 @@
  * or 'do' ( i.e, the break syllable version of 'not', which is a negative correspondence ) is a matter for you to judge.
  *
  * both 'be' and 'do' mean 'to correspond' or 'to correspond positively', and their negative forms, which negates only themselves,
- * mean 'not to correspond' or 'to correspond negatively', implying that only if the target value takes the opposite meaning,
+ * mean 'not to correspond' or 'to correspond negatively', implying that only if the target value takes the opposite meaning
  * does it correspond. for example, 'you aren't red' is equivalent to 'you are not red', meaning 'you' and 'red' do not correspond,
  * which implies 'you' corresponds to 'not red'. furthermore, 'aren't you' means 'you' does not correspond!
  *
