@@ -9,22 +9,21 @@
  * for a language, being clearly spoken and clearly heard is the top priority. that is why it is necessary to change the pronunciation
  * of certain words by adding break syllables. for example, 'play' is changed to 'to play', and 'be' is changed to 'to be', that is,
  * add a break syllable as a breakpoint to make the target word sound clearer in the middle of multiple words. another example,
- * 'do' is SUPERFICIALLY overlaid onto a subject to change pronunciation, helping to clearly locate the subject in a sentence.
+ * 'do' is superficially overlaid onto a subject to change pronunciation, helping to clearly locate the subject in a sentence.
  *
- * 'not' is a judgment concept in logic. it's a matter of 'true' or 'false'. for example, 'not him' means he is false, that is,
- * he is negated. ( placed in a context of choice, it means a negative choice against him. )
+ * 'not' is a judgment concept. it's a matter of 'true' or 'false'. for example, 'not him' means he is false, that is, he is negated.
  *
- * 'do' is a predicate that has degenerated into a break syllable. 'don't' is the negation of 'do', which means 'do' is false.
- * ( which means the opposite of 'do' is true. for example, if 'red' is false, then the opposite, 'not red', is true. )
+ * negation turns a value into its opposite meaning by marking the value as false with a negation mark. for example, if 'red' is false,
+ * then the opposite, 'not red', is true.
  *
- * negation flips a value by marking the value as false with a negation marker to turn the value into its opposite meaning.
+ * 'be' unconditionally establishes a one-to-one correspondence between 2 values, either a positive correspondence or a negative one.
+ * 'do' unconditionally establishes a one-to-one correspondence between 2 values, either a positive correspondence or a negative one.
  *
- * both 'do' and 'be' mean 'to connect', which can be extended to mean 'to conduct', like connecting one puddle of water to another.
- * their negative forms mean 'not to connect', which can be extended to mean 'not to conduct'. in other words, 'do' and 'be' refer to
- * connectivity or conductivity. whether connected or not, a correlation, either positive or negative, is unconditionally established.
+ * furthermore, whether to flip the meaning of a target value by altering the positive or negative correspondence through the negative
+ * form of 'be' or 'do' ( i.e, the break syllable version of 'not', which is a negative correspondence ) is a matter for you to judge!
  *
- * note: the negatives of 'do' and 'be' only negate themselves, while 'will', 'have', and 'can' have their own meanings, and their
- *       negative forms only negate themselves as well.
+ * note: both 'be' and 'do' mean 'to correspond', and their negative forms, which are negative correspondences, mean 'not to correspond',
+ *       only negating themselves.
  * note: in English, there are only 2 predicates, 'do' and 'be', which have already degenerated into break syllables, so we no longer
  *       use the predicate concept. instead, we use the complement concept.
  * note: a passive sentence is when the subject's role changes from the doer of an action to the receiver of the action.
@@ -95,6 +94,7 @@
  * 'do' or the secondary break syllable '-ing' is present, the elements are spread on both sides of the midline. when the primary break
  * syllable 'be' is present, the elements are distributed on just one side.
  *
+ * know that language logic is symmetrical in positives and negatives.
  * know that all the thinking in our brains is just mathematical permutations and combinations.
  *
  * https://github.com/topwaye/midline
