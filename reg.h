@@ -19,12 +19,14 @@
  * 'be' unconditionally establishes a one-to-one correspondence between 2 values, either a positive correspondence or a negative one.
  * 'do' unconditionally establishes a one-to-one correspondence between 2 values, either a positive correspondence or a negative one.
  *
- * furthermore, whether to flip the meaning of a target value by altering the positive or negative correspondence through the negative
- * form of 'be' or 'do' ( i.e, the break syllable version of 'not', which is a negative correspondence ) is a matter for you to judge.
+ * whether to flip the meaning of a target value by altering the positive or negative correspondence through the negative form of 'be'
+ * or 'do' ( i.e, the break syllable version of 'not', which is a negative correspondence ) is a matter for you to judge.
  *
- * note: both 'be' and 'do' mean 'to correspond' or 'to correspond positively', and their negative forms, which negates only themselves,
- *       mean 'not to correspond' or 'to correspond negatively', implying that only when the target value takes the opposite meaning
- *       does it correspond.
+ * both 'be' and 'do' mean 'to correspond' or 'to correspond positively', and their negative forms, which negates only themselves,
+ * mean 'not to correspond' or 'to correspond negatively', implying that only if the target value takes the opposite meaning,
+ * does it correspond. for example, 'you aren't red' is equivalent to 'you are not red', meaning 'you' and 'red' do not correspond,
+ * which implies 'you' corresponds to 'not red'. furthermore, 'aren't you' means 'you' does not correspond!
+ *
  * note: in English, there are only 2 predicates, 'be' and 'do', which have already degenerated into break syllables, so we no longer
  *       use the predicate concept. instead, we use the complement concept.
  * note: a passive sentence is when the subject's role changes from the doer of an action to the receiver of the action.
@@ -55,19 +57,19 @@
  *
  * here are example sentences applying the above formula:
  *
- * 1. who are you ?
+ * 1. who are you?
  *
  *             +you |
  *              who |
  *
- * 2. what do you think you play ?
+ * 2. what do you think you play?
  *
  *             +you |
  *            think |
  *              you |
  *             play | what
  *
- * 3. don't you want me to play with him ?
+ * 3. don't you want me to play with him?
  *
  *             -you |
  *             want | me
@@ -81,7 +83,7 @@
  *        ever live |
  *            young |
  *
- * 5. would you have been playing cards ?
+ * 5. would you have been playing cards?
  *
  *             +you |
  *        ++playing | cards
@@ -95,7 +97,7 @@
  * 'do' or the secondary break syllable '-ing' is present, the elements are spread on both sides of the midline. when the primary break
  * syllable 'be' is present, the elements are distributed on just one side.
  *
- * know that language logic is symmetrical in positives and negatives.
+ * know that the positive and negative in language logic are symmetrical.
  * know that all the thinking in our brains is just mathematical permutations and combinations.
  *
  * https://github.com/topwaye/midline
