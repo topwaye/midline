@@ -20,11 +20,11 @@
  * 'do' unconditionally establishes a one-to-one correspondence between 2 values, either a positive correspondence or a negative one.
  *
  * furthermore, whether to flip the meaning of a target value by altering the positive or negative correspondence through the negative
- * form of 'be' or 'do' ( i.e, the break syllable version of 'not', which is a negative correspondence ) is a matter for you to judge!
+ * form of 'be' or 'do' ( i.e, the break syllable version of 'not', which is a negative correspondence ) is a matter for you to judge.
  *
  * note: both 'be' and 'do' mean 'to correspond', and their negative forms, which are negative correspondences, mean 'not to correspond',
  *       only negating themselves.
- * note: in English, there are only 2 predicates, 'do' and 'be', which have already degenerated into break syllables, so we no longer
+ * note: in English, there are only 2 predicates, 'be' and 'do', which have already degenerated into break syllables, so we no longer
  *       use the predicate concept. instead, we use the complement concept.
  * note: a passive sentence is when the subject's role changes from the doer of an action to the receiver of the action.
  *
