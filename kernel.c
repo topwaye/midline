@@ -22,8 +22,9 @@
  * furthermore, whether to flip the meaning of a target value by altering the positive or negative correspondence through the negative
  * form of 'be' or 'do' ( i.e, the break syllable version of 'not', which is a negative correspondence ) is a matter for you to judge.
  *
- * note: both 'be' and 'do' mean 'to correspond', and their negative forms, which are negative correspondences, mean 'not to correspond',
- *       only negating themselves.
+ * note: both 'be' and 'do' mean 'to correspond' or 'to correspond positively', and their negative forms, which negates only themselves,
+ *       mean 'not to correspond' or 'to correspond negatively', implying that only when the target value takes the opposite meaning
+ *       does it correspond.
  * note: in English, there are only 2 predicates, 'be' and 'do', which have already degenerated into break syllables, so we no longer
  *       use the predicate concept. instead, we use the complement concept.
  * note: a passive sentence is when the subject's role changes from the doer of an action to the receiver of the action.
