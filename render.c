@@ -19,11 +19,23 @@
  * 'be' unconditionally establishes a one-to-one correspondence between 2 values, either a positive correspondence or a negative one.
  * 'do' unconditionally establishes a one-to-one correspondence between 2 values, either a positive correspondence or a negative one.
  *
- * whether to flip the meaning of a target value by altering the positive or negative correspondence through the negative form of 'be'
+ * a one-to-one correspondence involves an interaction among three values: a subject value, a correspondence value, and a target value.
+ * the possible values for each of the three in different cases are as follows:
+ *
+ *                 subject         correspondence  target
+ * case 1:         true            true            true
+ * case 2:         true            false           true
+ * case 3:         true            true            false
+ * case 4:         true            false           false
+ *
+ * case 1 is equivalent to case 4, i.e, case 1 and case 4 have the same meaning.
+ * case 2 is equivalent to case 3, i.e, case 2 and case 3 have the same meaning.
+ *
+ * whether to flip the meaning of a target value by altering a positive or negative correspondence through the negative form of 'be'
  * or 'do' ( i.e, the break syllable version of 'not', which is a negative correspondence ) is a matter for you to judge.
  *
  * both 'be' and 'do' mean 'to correspond' or 'to correspond positively', and their negative forms, which negates only themselves,
- * mean 'not to correspond' or 'to correspond negatively', implying that only if the target value takes the opposite meaning
+ * mean 'not to correspond' or 'to correspond negatively', implying that only if a target value takes the opposite meaning
  * does it correspond. for example, 'you aren't red' is equivalent to 'you are not red', meaning 'you' and 'red' do not correspond,
  * which implies 'you' corresponds to 'not red'. furthermore, 'aren't you' means 'you' does not correspond!
  *
