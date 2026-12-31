@@ -205,7 +205,7 @@ static void print_banner ( int group )
     /* echo the copyright information of this program */
 
     console_printf ( "***********************************************************************************************************************\n" );
-    console_printf ( "MIDLINE: ENGLISH RESETS YOUR BRAIN\n" );
+    console_printf ( "MIDLINE: ENGLISH IS MADE OF WATER\n" );
     console_printf ( "the English formula about how our brains construct sentences, called Midline, is shown below:\n" );
     console_printf ( "\n" );
     console_printf ( "      |\n" );

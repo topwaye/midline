@@ -1,4 +1,4 @@
-# MIDLINE: ENGLISH RESETS YOUR BRAIN
+# MIDLINE: ENGLISH IS MADE OF WATER
 Copyright (C) 1976.12.27 TOP WAYE topwaye@hotmail.com
 
 Basic human brain language logic shown by a recursive algorithm running on a basic CPU architecture.
