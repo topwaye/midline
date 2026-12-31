@@ -67,8 +67,8 @@
  *  C: a complement, which can be a verb, preposition, adjective, or noun, overlaid with break syllables.
  *  O: an object.
  *
- * note: the formulas above are like the structure of an ozone molecule, where one oxygen atom is bonded to another oxygen atom with
- *       a molecular bond, and the third oxygen atom is free.
+ * note: the formulas above are like the structure of an ozone molecule, where one oxygen atom S is bonded to another oxygen atom C
+ *       with a molecular bond, and the third oxygen atom O is relatively free.
  *
  * here are example sentences applying the formulas above:
  *
