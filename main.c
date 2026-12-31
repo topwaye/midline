@@ -67,7 +67,10 @@
  *  C: a complement, which can be a verb, preposition, adjective, or noun, overlaid with break syllables.
  *  O: an object.
  *
- * here are example sentences applying the above formula:
+ * note: the formulas above are like the structure of an ozone molecule, where one oxygen atom is bonded to another oxygen atom with
+ *       a molecular bond, and the third oxygen atom is free.
+ *
+ * here are example sentences applying the formulas above:
  *
  * 1. who are you?
  *
@@ -205,7 +208,7 @@ static void print_banner ( int group )
     /* echo the copyright information of this program */
 
     console_printf ( "***********************************************************************************************************************\n" );
-    console_printf ( "MIDLINE: ENGLISH IS MADE OF WATER\n" );
+    console_printf ( "MIDLINE: ENGLISH RESETTING\n" );
     console_printf ( "the English formula about how our brains construct sentences, called Midline, is shown below:\n" );
     console_printf ( "\n" );
     console_printf ( "      |\n" );
