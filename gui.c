@@ -28,16 +28,40 @@
  * case 3:         true            true            false
  * case 4:         true            false           false
  *
- * case 1 is equivalent to case 4, i.e, case 1 and case 4 have the same meaning.
- * case 2 is equivalent to case 3, i.e, case 2 and case 3 have the same meaning.
+ * case 1 = case 4, indicating case 1 and case 4 have the same meaning.
+ * case 2 = case 3, indicating case 2 and case 3 have the same meaning.
  *
  * whether to flip the meaning of a target value by altering a positive or negative correspondence through the negative form of 'be'
  * or 'do' ( i.e, the break syllable version of 'not', which is a negative correspondence ) is a matter for you to judge.
  *
  * both 'be' and 'do' mean 'to correspond' or 'to correspond positively', and their negative forms, which negates only themselves,
  * mean 'not to correspond' or 'to correspond negatively', implying that only if a target value takes the opposite meaning
- * does it correspond. for example, 'you aren't red' is equivalent to 'you are not red', meaning 'you' and 'red' do not correspond,
- * which implies 'you' corresponds to 'not red'. furthermore, 'aren't you' means 'you' does not correspond!
+ * does it correspond.
+ *
+ * in English, a subject is not an individual subject, but an aggregated subject overlaid with a break syllable, in other words,
+ * a subject in English has a state rather than being stateless. an aggregated subject expresses a complete meaning.
+ *
+ * here are examples of aggregated subjects:
+ *
+ * 'aren't you' indicates a 'non-corresponding' version of 'you', meaning 'you' does not correspond.
+ * 'don't you' indicates a 'non-corresponding' version of 'you', meaning 'you' does not correspond.
+ * 'can't you' indicates an 'incapable' version of 'you', meaning 'you' does not have the ability.
+ *
+ * now let's look at a complete example sentence:
+ *
+ * 'you aren't red' = 'you aren't' + 'red'
+ *
+ * the expression above indicates a 'non-corresponding' version of 'you' plus 'red', meaning 'you' and 'red' do not correspond.
+ * that is the full original meaning of this sentence, implying 'you' corresponds to 'not red' ( i.e, case 2 = case 3 ), which is
+ * equivalent to the expression below:
+ *
+ * 'you are not red' = 'you are' + 'not red'
+ *
+ * the result of the expression above is stored in the subject 'you' as the full meaning of the sentence where there is only a subject
+ * entity and no object entity.
+ *
+ * in a sentence where both subject and object entities are present, the result of a subject expression is stored in the subject entity,
+ * and the result of an object expression is stored in the object entity. together, they express the full meaning of the sentence.
  *
  * note: in English, there are only 2 predicates, 'be' and 'do', which have already degenerated into break syllables, so we no longer
  *       use the predicate concept. instead, we use the complement concept.
@@ -66,9 +90,6 @@
  *  S: a subject.
  *  C: a complement, which can be a verb, preposition, adjective, or noun, overlaid with break syllables.
  *  O: an object.
- *
- * note: the formulas above are like the structure of an ozone molecule, where one oxygen atom S is bonded to another oxygen atom C
- *       with a molecular bond, and the third oxygen atom O is relatively free.
  *
  * here are example sentences applying the formulas above:
  *
